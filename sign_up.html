@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <link rel="icon" type="image/png" href="./assets/images/logo.png">
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./assets/css/all.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+    
+
+
+<div class="container d-flex justify-content-center align-items-center vh-100">
+    <div class="w-50">
+        <form class="p-5 border rounded-5 bg-light d-flex flex-column justify-content-center gap-2" id="form">
+            <label for="name">Enter your name</label>
+            <input type="text" id="name" class="form-control">
+
+            <label for="email">Enter your email</label>
+            <input type="email" id="email" class="form-control" required>
+
+            <label for="password">Enter password</label>
+            <input type="password" id="password" class="form-control" required>
+            <p id="error" class="pt"></p>
+            
+            <label for="confirmPassword">Confirm Password</label>
+            <input type="password" id="confirmPassword" class="form-control" required>
+            <p id="notSame"></p>
+
+            <button class="btn btn-success" onclick="regesiter()" type="button">Sign Up</button>
+            <p class="text-center fs-6">OR</p>
+
+            <a class="btn btn-success" type="submit" href="index.html" >I already have an account</a>
+        </form>
+    </div>
+</div>
+
+
+
+    <script src="./assets/js/bootstrap.bundle.min.js"></script>
+    <script src="./assets/js/all.min.js"></script>
+    <script src="./assets/js/bootstrap.min.js"></script>
+    <script src="./assets/js/script.js"></script>
+</body>
+</html>

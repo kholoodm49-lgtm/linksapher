@@ -1,0 +1,44 @@
+body{
+    background-color: rgb(232, 250, 230);
+}
+
+.image{
+    width: 65px;
+}
+
+ul li{
+    transition: all 1s ease-in;
+}
+
+ul li:hover{
+    transform: scale(1.2);
+}
+
+
+.container li a:hover{
+    color: rgb(109, 176, 211);
+}
+
+
+
+.img:hover{
+    cursor: pointer;
+}
+
+
+
+.vid:hover{
+    cursor: pointer;
+}
+
+
+.art:hover{
+    cursor: pointer;
+}
+
+.red{
+    color: red;
+    font-size: small;
+}
+
+

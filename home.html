@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Link Sphere</title>
+    <link rel="icon" type="image/png" href="./assets/images/logo.png">
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./assets/css/all.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+    
+
+
+<nav class="navbar navbar-expand-lg navbar-light bg-light px-4">
+  <div class="container">
+
+    <div class="d-flex align-items-center gap-1">
+      <a class="navbar-brand m-0" href="#">
+        <img src="./assets/images/logo.png" alt="logo" class="image mt-1">
+      </a>
+
+      <form class="d-md-flex">
+        <input class="form-control" type="search" placeholder="Search" style="width:200px;">
+      </form>
+    </div>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav mx-auto d-flex flex-column flex-lg-row gap-3 gap-lg-5 text-center">
+        <li class="nav-item">
+          <a class="nav-link" href="home.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="profile.html">Profile</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Log Out</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<div class="container d-flex justify-content-center mt-5">
+
+  <div class="card w-100 w-md-75 w-lg-50 bg-light text-center">
+    <button type="button" class="btn btn-outline-info border rounded-5 text-start text-dark m-3 p-2 w-75 m-auto mt-3" data-bs-toggle="modal" data-bs-target="#exampleModal">
+      Start a post
+    </button>
+    <div class="row text-center">
+      <div class="col-4 ">
+        <p class="mt-5 img">image</p>
+        <i class="fa-regular fa-image fs-4 iconimg img" style="color: rgb(116, 192, 252);"></i>   
+      </div>
+      <div class="col-4 ">
+        <p class="mt-5 vid">video</p>
+        <i class="fa-solid fa-video fs-4 iconvideo vid" style="color: rgb(116, 192, 252);"></i>
+      </div>
+      <div class="col-4 ">
+        <p class="mt-5 art">article</p>
+        <i class="fa-regular fa-newspaper fs-4 iconart art" style="color: rgb(116, 192, 252);"></i>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="exampleModalLabel">new post</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <textarea class="w-100 border-0 h-100">What do you want to talk about?</textarea>
+      </div>
+      <div class="modal-footer">
+        <i class="fa-solid fa-plus fs-3" style="color: rgb(99, 230, 190);" title="add atachment"></i>
+        <button type="button" class="btn btn-primary">post now</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="container mt-4">
+  <div class="row g-3">
+    <div class="col-12 col-md-4 col-lg-3">
+      <div class="card text-center p-3">
+        <img src="./assets/images/images.jpg" class="rounded-circle mt-auto mb-2">
+        <h6>Kholood</h6>
+        <p class="text-muted">Frontend Developer</p>
+      </div>
+    </div>
+
+    
+    <div class="col-12 col-md-8 col-lg-6">
+      <div class="card mt-3 p-3">
+        <h6>Kholood Mohamed</h6>
+        <p class="text-muted">Frontend Developer</p>
+        <p>Hello, this is my first post </p>
+        <div class="d-flex justify-content-between">
+          <button class="btn btn-light">Like</button>
+          <button class="btn btn-light">Comment</button>
+      </div>
+
+    </div>
+    <div class="card mt-3 p-3 shadow-sm">
+      <h6>Kholood Mohamed</h6>
+      <p class="text-muted">Frontend Developer</p>
+      <p>hello tech</p>
+      <img src="./assets/images/download.jpg" class="img-fluid rounded mt-2">
+      <div class="d-flex justify-content-between mt-3">
+        <button class="btn btn-light">Like</button>
+        <button class="btn btn-light">Comment</button>
+    </div>
+  </div>
+
+  <div class="card mt-3 p-3 shadow-sm">
+      <h6>Kholood Mohamed</h6>
+      <p class="text-muted">Frontend Developer</p>
+      <p>welcom ai</p>
+      <img src="./assets/images/download (1).jpg" class="img-fluid rounded mt-2">
+      <div class="d-flex justify-content-between mt-3">
+        <button class="btn btn-light">Like</button>
+        <button class="btn btn-light">Comment</button>
+    </div>
+  </div>
+
+  <div class="card mt-3 p-3 shadow-sm">
+      <h6>Kholood Mohamed</h6>
+      <p class="text-muted">Frontend Developer</p>
+      <p>repot</p>
+      <img src="./assets/images/images (1).jpg" class="img-fluid rounded mt-2">
+      <div class="d-flex justify-content-between mt-3">
+        <button class="btn btn-light">Like</button>
+        <button class="btn btn-light">Comment</button>
+    </div>
+  </div>
+</div>
+
+    
+    <div class="col-12 col-md-4 col-lg-3">
+      <div class="card p-3">
+        <h6>Network</h6>
+        <div class="d-flex align-items-center justify-content-between mt-2">
+          <span>Ahmed</span>
+          <button class="btn btn-outline-primary btn-sm">Connect</button>
+        </div>
+        <div class="d-flex align-items-center justify-content-between mt-2">
+          <span>Sara</span>
+          <button class="btn btn-outline-primary btn-sm">Connect</button>
+      </div>
+    </div>
+    </div>
+
+  </div>
+</div>
+
+
+    <script src="./assets/js/bootstrap.bundle.min.js"></script>
+    <script src="./assets/js/all.min.js"></script>
+    <script src="./assets/js/bootstrap.min.js"></script>
+    <script src="./assets/js/script.js"></script>
+</body>
+</html>
